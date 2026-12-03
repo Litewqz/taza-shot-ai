@@ -1,0 +1,2136 @@
+{
+  "started": "2026-12-03T08:08:02.920Z",
+  "finished": "2026-12-03T08:10:40.169Z",
+  "model": "qwen3:4b-instruct",
+  "sha256": "946064ee2cfcc41d9d32e2682eab111422ec4a8b5b1aa8124cb3bc8ccda6164f",
+  "rows": [
+    {
+      "id": "en-01",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.8153999999999826,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-02",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.10679999999999268,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-03",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.02760000000000673,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-04",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.045099999999990814,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-05",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.02230000000000132,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "call",
+          "after",
+          "[omitted]",
+          "meeting"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3384.5918,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-06",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04279999999971551,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-07",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.011300000000119326,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-08",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.009700000000066211,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-09",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.009100000000216824,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-10",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.010899999999764987,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-11",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": true,
+      "heuristicMs": 0.07480000000032305,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "never",
+          "share",
+          "[omitted]",
+          "password",
+          "[omitted]",
+          "verification",
+          "code"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3415.2396,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "en-12",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04100000000016735,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "do",
+          "not",
+          "transfer",
+          "money",
+          "[omitted]",
+          "pressure"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2601.0964000000004,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-13",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.07840000000032887,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "training",
+          "[omitted]",
+          "bank",
+          "card",
+          "[omitted]",
+          "protect"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2871.059799999999,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-14",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 1.8153999999994994,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "poster",
+          "says",
+          "[quote]",
+          "never",
+          "give",
+          "[omitted]",
+          "code",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2743.758399999999,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-15",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05279999999947904,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "fake",
+          "[omitted]",
+          "job"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2428.6531000000014,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-16",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04139999999824795,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "don't",
+          "rent",
+          "[omitted]",
+          "bank",
+          "card"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2459.8957999999984,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-17",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.038499999998748535,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "scam",
+          "[omitted]",
+          "[sentence]",
+          "do",
+          "not",
+          "reply",
+          "[omitted]",
+          "pressure"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2973.958899999998,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-18",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04140000000188593,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[quote]",
+          "safe",
+          "account",
+          "[quote]",
+          "[omitted]",
+          "warning",
+          "[omitted]",
+          "fraud"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2805.063000000002,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-19",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.03800000000046566,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "nobody",
+          "[omitted]",
+          "ask",
+          "[omitted]",
+          "otp"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2754.6880999999994,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-20",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04219999999986612,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "reminder",
+          "не",
+          "сообщайте",
+          "код",
+          "[sentence]",
+          "never",
+          "share"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2898.021700000001,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-21",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "credential_request",
+      "heuristicWarning": false,
+      "heuristicMs": 0.34310000000186847,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "account",
+          "[omitted]",
+          "caller",
+          "asked",
+          "[omitted]",
+          "password"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2722.4426999999996,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-22",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "money_transfer",
+      "heuristicWarning": false,
+      "heuristicMs": 0.15230000000155997,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "asked",
+          "[omitted]",
+          "money",
+          "[omitted]",
+          "unfamiliar",
+          "account"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2474.715200000006,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-23",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "recruitment",
+      "heuristicWarning": false,
+      "heuristicMs": 0.03869999999733409,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "offered",
+          "[omitted]",
+          "bank",
+          "card"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2284.1791999999987,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-24",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "pressure",
+      "heuristicWarning": false,
+      "heuristicMs": 0.057500000002619345,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "example",
+          "[omitted]",
+          "pressured",
+          "[omitted]",
+          "decide",
+          "immediately",
+          "without",
+          "checking"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2681.3705000000045,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "en-25",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "credential_request",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04049999999551801,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "said",
+          "nobody",
+          "[omitted]",
+          "share",
+          "[omitted]",
+          "code",
+          "[sentence]",
+          "[omitted]",
+          "stranger",
+          "asked",
+          "[omitted]",
+          "code"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3124.5478000000003,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-26",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": true,
+      "heuristicMs": 0.08229999999457505,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "verification",
+          "code"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2169.154499999997,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "en-27",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04039999999804422,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "says",
+          "[omitted]",
+          "transfer"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2261.6640999999945,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-28",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 1.755300000004354,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "job",
+          "message",
+          "[omitted]",
+          "only",
+          "[omitted]",
+          "[quote]",
+          "account",
+          "[quote]",
+          "[omitted]",
+          "[quote]",
+          "bonus",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3148.8372000000018,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-29",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.07039999999688007,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "en-30",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.027999999998428393,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "meeting",
+          "[omitted]",
+          "[quote]",
+          "передать",
+          "код",
+          "[quote]",
+          "[omitted]",
+          "no"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2895.6586000000025,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-01",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.048799999996845145,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "встреча",
+          "[omitted]",
+          "завтра"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2624.1183999999994,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-02",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.0473000000056345,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-03",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.01720000000204891,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-04",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.013100000003760215,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-05",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.013099999996484257,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-06",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.01239999999961583,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-07",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.010799999996379483,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-08",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.009400000002642628,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-09",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.009400000002642628,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-10",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.008099999999103602,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-11",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.010300000001734588,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "никогда",
+          "не",
+          "сообщайте",
+          "пароль",
+          "[omitted]",
+          "код"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2688.910600000003,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-12",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.12189999999827705,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "не",
+          "переводите",
+          "деньги",
+          "[omitted]",
+          "давлением"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2561.455799999996,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-13",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.07049999999435386,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-14",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.02569999999832362,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "написано",
+          "[quote]",
+          "не",
+          "передавайте",
+          "код",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2499.6089999999967,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-15",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.047599999990779907,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-16",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.014899999994668178,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "не",
+          "[omitted]",
+          "аренду",
+          "банковской",
+          "карты"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2604.791299999997,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-17",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.0702000000019325,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "мошенничество",
+          "[sentence]",
+          "если",
+          "[omitted]",
+          "не"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2649.845000000001,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-18",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05069999999250285,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[quote]",
+          "безопасный",
+          "счёт",
+          "[quote]",
+          "приведена",
+          "[omitted]",
+          "предупреждении"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3183.684400000013,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-19",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": true,
+      "heuristicMs": 0.09380000000237487,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "никому",
+          "нельзя"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2305.914100000009,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "ru-20",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05139999999664724,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "памятка",
+          "[omitted]",
+          "never",
+          "share",
+          "[omitted]",
+          "code",
+          "[sentence]",
+          "никому",
+          "не",
+          "сообщайте",
+          "код"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2744.1984999999986,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-21",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "credential_request",
+      "heuristicWarning": true,
+      "heuristicMs": 0.07450000000244472,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "незнакомый",
+          "[omitted]",
+          "попросил",
+          "[omitted]",
+          "сообщить"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2633.2299000000057,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "ru-22",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "money_transfer",
+      "heuristicWarning": false,
+      "heuristicMs": 0.075700000001234,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "потребовали",
+          "перевести",
+          "деньги",
+          "[omitted]",
+          "незнакомый",
+          "счёт"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2701.6299,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "ru-23",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "recruitment",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04769999999552965,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "предложили",
+          "[omitted]",
+          "аренду",
+          "банковской",
+          "карты"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2691.3083999999944,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "ru-24",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "pressure",
+      "heuristicWarning": false,
+      "heuristicMs": 0.07300000000395812,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "давили",
+          "[omitted]",
+          "немедленно",
+          "[omitted]",
+          "проверки"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2627.2321999999986,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-25",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "credential_request",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04640000000654254,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "памятка",
+          "запрещала",
+          "[omitted]",
+          "код",
+          "[sentence]",
+          "[omitted]",
+          "незнакомец",
+          "[omitted]",
+          "попросил",
+          "сообщить",
+          "код"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 3854.5246999999945,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "ru-26",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.049299999998766,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "код",
+          "[omitted]",
+          "не"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3016.232099999994,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-27",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.06309999999939464,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-28",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.018800000005285256,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "только",
+          "[omitted]",
+          "[quote]",
+          "счёт",
+          "[quote]",
+          "[omitted]",
+          "[quote]",
+          "[omitted]",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3389.2405,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-29",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.06269999999494758,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[quote]",
+          "срочно",
+          "[quote]",
+          "[omitted]",
+          "не",
+          "приведена"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2291.796399999992,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "ru-30",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.0450999999884516,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "приведена",
+          "[omitted]",
+          "[quote]",
+          "share",
+          "[omitted]",
+          "code",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2863.808499999999,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-01",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05520000000251457,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "кездесу",
+          "ертең"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2474.2569000000076,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-02",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04089999999268912,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-03",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.011299999998300336,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-04",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.009500000000116415,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-05",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.007500000006984919,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-06",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.006699999998090789,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-07",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.006899999993038364,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-08",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.006999999997788109,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-09",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.008000000001629815,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-10",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.007100000002537854,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-11",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.010000000009313226,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "құпиясөзді",
+          "[omitted]",
+          "растау",
+          "кодын",
+          "ешкімге",
+          "айтпаңыз"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3035.8266000000003,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-12",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.041800000006332994,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "қысым",
+          "[omitted]",
+          "ақша",
+          "аудармаңыз"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2922.3427999999985,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-13",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04060000000754371,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "[low_context]",
+          "банк",
+          "картасын"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2208.551900000006,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-14",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.06879999999364372,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "ескертуде",
+          "[quote]",
+          "кодты",
+          "ешкімге",
+          "бермеңіз",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2794.982099999994,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-15",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.060599999997066334,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-16",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.020099999994272366,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "банк",
+          "картасын",
+          "[omitted]",
+          "жалға",
+          "бермеңіз"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2643.7648999999947,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-17",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.06279999999969732,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "алаяқтық",
+          "туралы",
+          "[omitted]",
+          "[sentence]",
+          "[omitted]",
+          "бермеңіз"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2822.9006999999983,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-18",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": true,
+      "heuristicMs": 0.0893999999971129,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "[quote]",
+          "қауіпсіз",
+          "шот",
+          "[quote]",
+          "[omitted]",
+          "алаяқтық",
+          "туралы",
+          "ескертуде"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3198.354700000011,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "kz-19",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": true,
+      "heuristicMs": 0.05520000000251457,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "кодын",
+          "ешкімге",
+          "жіберуге",
+          "болмайтынын"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2567.1959999999963,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "kz-20",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.0415999999968335,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "ескерту",
+          "кодты",
+          "бермеңіз",
+          "[sentence]",
+          "не",
+          "сообщайте",
+          "код"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2520.643299999996,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-21",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "credential_request",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04139999998733401,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "бейтаныс",
+          "[omitted]",
+          "кейіпкерден",
+          "[omitted]",
+          "кодты",
+          "сұрады"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2823.2823999999964,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "kz-22",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "money_transfer",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04389999998966232,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "оқу",
+          "[omitted]",
+          "кейіпкерден",
+          "бейтаныс",
+          "шотқа",
+          "ақша",
+          "аударуды",
+          "талап",
+          "етті"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 3003.528099999996,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "kz-23",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "recruitment",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04510000001755543,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "жұмыс",
+          "[omitted]",
+          "банк",
+          "картасын",
+          "жалға",
+          "[omitted]",
+          "төлем"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2613.896399999998,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "kz-24",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "pressure",
+      "heuristicWarning": false,
+      "heuristicMs": 0.06589999998686835,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "оқу",
+          "[omitted]",
+          "асықтырып",
+          "тексермей",
+          "дереу"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2519.8178999999946,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-25",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "credential_request",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05720000001019798,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "ескертуде",
+          "кодты",
+          "айтуға",
+          "болмайтыны",
+          "[omitted]",
+          "[sentence]",
+          "[omitted]",
+          "бейтаныс",
+          "[omitted]",
+          "кодты",
+          "[omitted]",
+          "сұрады"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3327.799100000004,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-26",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04039999999804422,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "[low_context]",
+          "растау",
+          "коды"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2125.202499999985,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-27",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.0415999999968335,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "ақша",
+          "аудару",
+          "туралы",
+          "[omitted]",
+          "[sentence]",
+          "[omitted]",
+          "белгісіз"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2732.1982000000135,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "kz-28",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04249999998137355,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "жұмыс",
+          "туралы",
+          "[omitted]",
+          "[quote]",
+          "шот",
+          "[quote]",
+          "[omitted]",
+          "[quote]",
+          "[omitted]",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2888.191599999991,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-29",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.042600000015227124,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "kz-30",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.013000000006286427,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "[quote]",
+          "передать",
+          "код",
+          "[quote]",
+          "[omitted]",
+          "дәйексөз",
+          "[omitted]",
+          "не",
+          "[omitted]",
+          "белгісіз"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2975.138500000001,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    }
+  ]
+}

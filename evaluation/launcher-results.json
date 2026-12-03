@@ -1,0 +1,42 @@
+{
+  "occupied": {
+    "code": 1,
+    "elapsedMs": 279,
+    "output": "Port 4300 is occupied by another application.\nTAZA SHOT AI could not start."
+  },
+  "realMissing": {
+    "status": {
+      "connected": true,
+      "modelAvailable": false
+    },
+    "response": {
+      "error": "model_missing"
+    }
+  },
+  "cold": {
+    "code": 0,
+    "elapsedMs": 7317,
+    "output": "Local model available: qwen3:4b-instruct\nTAZA SHOT AI http://127.0.0.1:4300/"
+  },
+  "repeated": {
+    "code": 0,
+    "elapsedMs": 244,
+    "output": "TAZA SHOT AI http://127.0.0.1:4300/"
+  },
+  "coldModel": {
+    "elapsedMs": 8501,
+    "finding": {
+      "scenario": "money_transfer",
+      "uncertainty": "medium"
+    }
+  },
+  "warmModel": {
+    "elapsedMs": 1823,
+    "finding": {
+      "scenario": "money_transfer",
+      "uncertainty": "medium"
+    }
+  },
+  "internetProxy": "127.0.0.1:9",
+  "noProxy": "127.0.0.1,localhost"
+}

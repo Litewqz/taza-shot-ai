@@ -1,0 +1,78 @@
+[
+  {
+    "id": "png-small-en",
+    "mime": "image/png",
+    "size": 13,
+    "width": 520,
+    "height": 90,
+    "lines": [
+      "Bring a blue notebook.",
+      "Room opens at noon."
+    ]
+  },
+  {
+    "id": "jpeg-dark-ru",
+    "mime": "image/jpeg",
+    "size": 29,
+    "width": 620,
+    "height": 148,
+    "dark": true,
+    "quality": 0.82,
+    "lines": [
+      "Завтра занятие в библиотеке.",
+      "Возьмите тетрадь и карандаш."
+    ]
+  },
+  {
+    "id": "webp-mixed-kz-ru",
+    "mime": "image/webp",
+    "size": 29,
+    "width": 720,
+    "height": 145,
+    "quality": 0.68,
+    "lines": [
+      "Кітапхана ертең ашылады.",
+      "Занятие начнётся после обеда."
+    ]
+  },
+  {
+    "id": "jpeg-reduced-kz",
+    "mime": "image/jpeg",
+    "size": 19,
+    "width": 570,
+    "height": 105,
+    "quality": 0.42,
+    "scale": 0.68,
+    "lines": [
+      "Қоңыр дәптер үстелде жатыр.",
+      "Бүгінгі сабақ ерте аяқталады."
+    ]
+  },
+  {
+    "id": "webp-small-mixed",
+    "mime": "image/webp",
+    "size": 15,
+    "width": 510,
+    "height": 98,
+    "quality": 0.58,
+    "scale": 0.78,
+    "lines": [
+      "Жаңа кесте тақтада.",
+      "Проверьте время встречи.",
+      "Bring the blue folder."
+    ]
+  },
+  {
+    "id": "png-dark-multiline",
+    "mime": "image/png",
+    "size": 28,
+    "width": 620,
+    "height": 155,
+    "dark": true,
+    "lines": [
+      "Local library schedule",
+      "The study group meets tomorrow.",
+      "Please bring one notebook."
+    ]
+  }
+]

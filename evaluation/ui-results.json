@@ -1,0 +1,23 @@
+{
+  "browserProvider": "mock",
+  "clientTimeoutMs": 40050,
+  "repeatedClick": "one request",
+  "cancelled": "signal aborted; heuristics preserved",
+  "missingModel": "heuristic fallback",
+  "reload": "idle",
+  "evidence": "masked JSON and confirmation declined/accepted for raw JSON",
+  "desktopWidth": 1440,
+  "mobileWidth": 390,
+  "languages": [
+    "kz",
+    "ru",
+    "en"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "renderedRoutes": 10,
+  "externalRequests": 0,
+  "runtimeErrors": 0
+}

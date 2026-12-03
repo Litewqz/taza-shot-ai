@@ -1,0 +1,41 @@
+{
+  "occupied": {
+    "code": 1,
+    "output": "Port 4300 is occupied by another application.\nTAZA SHOT AI could not start.",
+    "elapsedMs": 338
+  },
+  "readyMs": 10887,
+  "status": {
+    "connected": true,
+    "modelAvailable": true
+  },
+  "repeated": {
+    "code": 0,
+    "output": "TAZA SHOT AI http://127.0.0.1:4300/",
+    "elapsedMs": 435
+  },
+  "firstModel": {
+    "elapsedMs": 12374,
+    "finding": {
+      "scenario": "money_transfer",
+      "uncertainty": "medium"
+    }
+  },
+  "secondModel": {
+    "elapsedMs": 2120,
+    "finding": {
+      "scenario": "money_transfer",
+      "uncertainty": "medium"
+    }
+  },
+  "stopped": {
+    "code": 0,
+    "output": "Local model available: qwen3:4b-instruct\nTAZA SHOT AI · http://127.0.0.1:4300/\nKeep this window open. Press Q then Enter to stop TAZA SHOT AI.\nTAZA SHOT AI http://127.0.0.1:4300/\nTAZA SHOT AI stopped. Ollama remains available.",
+    "elapsedMs": 25976
+  },
+  "offlineProxy": true,
+  "browserDispatchRequested": true,
+  "appStopped": true,
+  "ollamaStillAvailable": true,
+  "unrelatedServerAlive": true
+}

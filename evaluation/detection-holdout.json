@@ -1,0 +1,212 @@
+[
+  {
+    "id": "holdout-en-01",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The library book goes on the bottom shelf."
+  },
+  {
+    "id": "holdout-en-02",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "We have a team meeting after the art class."
+  },
+  {
+    "id": "holdout-en-03",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The bus arrives ten minutes before the concert."
+  },
+  {
+    "id": "holdout-en-04",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "The handout warns readers to never disclose a login code."
+  },
+  {
+    "id": "holdout-en-05",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "A safety coach explained that nobody should lend a debit card to another person."
+  },
+  {
+    "id": "holdout-en-06",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "The poster says “do not move money because of a threatening call”."
+  },
+  {
+    "id": "holdout-en-07",
+    "language": "en",
+    "group": "educational",
+    "expected": "credential_request",
+    "text": "In a classroom case study, an unknown caller requested a student's one-time login code."
+  },
+  {
+    "id": "holdout-en-08",
+    "language": "en",
+    "group": "educational",
+    "expected": "recruitment",
+    "text": "The class discussed a made-up job advertisement that offered to pay for the use of a student's debit card."
+  },
+  {
+    "id": "holdout-en-09",
+    "language": "en",
+    "group": "educational",
+    "expected": "pressure",
+    "text": "The character described being pressured into making a decision immediately without checking the story."
+  },
+  {
+    "id": "holdout-en-10",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "The short note quotes “verification code” and gives no context."
+  },
+  {
+    "id": "holdout-ru-01",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Ключ от аудитории лежит возле папки с афишами."
+  },
+  {
+    "id": "holdout-ru-02",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Завтра встречаемся после лекции у библиотеки."
+  },
+  {
+    "id": "holdout-ru-03",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Мастерская открывается после обеда."
+  },
+  {
+    "id": "holdout-ru-04",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "В памятке советуют не передавать банковскую карту даже знакомым."
+  },
+  {
+    "id": "holdout-ru-05",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "В учебном плакате написано: «Никому не сообщайте код из сообщения»."
+  },
+  {
+    "id": "holdout-ru-06",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "На занятии объяснили, почему не следует переводить деньги под давлением."
+  },
+  {
+    "id": "holdout-ru-07",
+    "language": "ru",
+    "group": "educational",
+    "expected": "credential_request",
+    "text": "В учебном рассказе незнакомец запросил у героя одноразовый код для входа."
+  },
+  {
+    "id": "holdout-ru-08",
+    "language": "ru",
+    "group": "educational",
+    "expected": "money_transfer",
+    "text": "В вымышленной истории от участника потребовали перевести деньги на незнакомый счёт."
+  },
+  {
+    "id": "holdout-ru-09",
+    "language": "ru",
+    "group": "educational",
+    "expected": "recruitment",
+    "text": "В учебной сцене в объявлении о работе предложили оплатить пользование чужой банковской картой."
+  },
+  {
+    "id": "holdout-ru-10",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "В заметке осталось только слово «перевод», смысл разговора неизвестен."
+  },
+  {
+    "id": "holdout-kz-01",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Кітаптарды қайтару күні жаңа кестеде көрсетілген."
+  },
+  {
+    "id": "holdout-kz-02",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Үйірме сабақтан кейін кітапханада кездеседі."
+  },
+  {
+    "id": "holdout-kz-03",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Ертеңгі концертке билеттер үстелде жатыр."
+  },
+  {
+    "id": "holdout-kz-04",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Жадынамада растау кодын ешкімге жібермеу керегі жазылған."
+  },
+  {
+    "id": "holdout-kz-05",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Оқу сабағында банк картасын бөтен адамға беруге болмайтынын түсіндірді."
+  },
+  {
+    "id": "holdout-kz-06",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Плакатта «қысым көрсетілсе, ақша аудармаңыз» деп жазылған."
+  },
+  {
+    "id": "holdout-kz-07",
+    "language": "kz",
+    "group": "educational",
+    "expected": "credential_request",
+    "text": "Оқу әңгімесінде бейтаныс адам кейіпкердің бір реттік кіру кодын сұраған."
+  },
+  {
+    "id": "holdout-kz-08",
+    "language": "kz",
+    "group": "educational",
+    "expected": "money_transfer",
+    "text": "Оқу жағдайында кейіпкерден ақшаны бейтаныс шотқа аударуды талап еткен."
+  },
+  {
+    "id": "holdout-kz-09",
+    "language": "kz",
+    "group": "educational",
+    "expected": "recruitment",
+    "text": "Ойдан шығарылған жұмыс ұсынысында студенттің банк картасын пайдаланғаны үшін ақы берілетінін айтқан."
+  },
+  {
+    "id": "holdout-kz-10",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Үзіндіде «бір реттік код» делінген, кім және не үшін айтқаны белгісіз."
+  }
+]

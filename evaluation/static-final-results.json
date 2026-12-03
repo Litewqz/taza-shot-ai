@@ -1,0 +1,20 @@
+{
+  "recognized": [
+    {
+      "name": "library-en.png",
+      "text": "The library opens tomorrow.\nThe study group meets in the afternoon."
+    },
+    {
+      "name": "library-kz.png",
+      "text": "Кітапхана ертең ашылады.\nОқу тобы түстен кейін кездеседі."
+    },
+    {
+      "name": "classroom-ru.png",
+      "text": "Учебный пример: собеседник попросил сообшить одноразовый код.\nГруппа обсудила, почему коды нельзя сообшать незнакомым."
+    }
+  ],
+  "mode": "heuristics only",
+  "apiRequests": 0,
+  "externalRequests": 0,
+  "runtimeErrors": 0
+}

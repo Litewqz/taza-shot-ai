@@ -1,0 +1,14 @@
+{
+  "provider": "real Ollama",
+  "exportedMode": "metadata-only",
+  "recognized": "Учебный пример: собеседник попросил сообшить одноразовый код.\nГруппа обсудила, почему коды нельзя сообшать незнакомым.",
+  "correctedBeforeAnalysis": true,
+  "checkedLegalLocales": [
+    "en",
+    "kz",
+    "ru"
+  ],
+  "checkedOfficialLinks": 10,
+  "externalRequests": 0,
+  "unexpectedPosts": 0
+}

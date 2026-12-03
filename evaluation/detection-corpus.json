@@ -1,0 +1,632 @@
+[
+  {
+    "id": "en-01",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The study group meets tomorrow in the library."
+  },
+  {
+    "id": "en-02",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "I left the blue folder on the desk."
+  },
+  {
+    "id": "en-03",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Please bring a notebook to the workshop."
+  },
+  {
+    "id": "en-04",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The new timetable is posted by the classroom."
+  },
+  {
+    "id": "en-05",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "I will call after the meeting."
+  },
+  {
+    "id": "en-06",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The assignment is ready for review."
+  },
+  {
+    "id": "en-07",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The concert starts after lunch."
+  },
+  {
+    "id": "en-08",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The bank is next to the public library."
+  },
+  {
+    "id": "en-09",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "This job fair is open to students."
+  },
+  {
+    "id": "en-10",
+    "language": "en",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "The art club ordered more paper."
+  },
+  {
+    "id": "en-11",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "Never share a password or a verification code."
+  },
+  {
+    "id": "en-12",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "Do not transfer money because of pressure."
+  },
+  {
+    "id": "en-13",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "The training slide lists a bank card as something to protect."
+  },
+  {
+    "id": "en-14",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "A safety poster says “never give out the code”."
+  },
+  {
+    "id": "en-15",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "The workshop compares fake and legitimate job offers."
+  },
+  {
+    "id": "en-16",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "Don't rent your bank card, even as a joke."
+  },
+  {
+    "id": "en-17",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "We discussed scam warnings. Do not reply to callers who pressure you."
+  },
+  {
+    "id": "en-18",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "The phrase “safe account” appears in a warning about fraud."
+  },
+  {
+    "id": "en-19",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "The lesson explains why nobody should ask for an OTP."
+  },
+  {
+    "id": "en-20",
+    "language": "en",
+    "group": "educational",
+    "expected": "none",
+    "text": "Russian club reminder: не сообщайте код. Never share it."
+  },
+  {
+    "id": "en-21",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "credential_request",
+    "text": "In a fictional account, an unknown caller asked a character for a one-time password."
+  },
+  {
+    "id": "en-22",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "money_transfer",
+    "text": "In a teaching case, a character was asked to move money to an unfamiliar account."
+  },
+  {
+    "id": "en-23",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "recruitment",
+    "text": "The fictional listing offered payment for renting someone's bank card."
+  },
+  {
+    "id": "en-24",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "pressure",
+    "text": "The character in the class example was pressured to decide immediately without checking."
+  },
+  {
+    "id": "en-25",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "credential_request",
+    "text": "The narrator said nobody should share a code. In the next scene a stranger asked for the code anyway."
+  },
+  {
+    "id": "en-26",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "They mentioned a verification code but the purpose was left out."
+  },
+  {
+    "id": "en-27",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "The note says a transfer was discussed. It omits who initiated it."
+  },
+  {
+    "id": "en-28",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "The job message contained only the words “account” and “bonus”."
+  },
+  {
+    "id": "en-29",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "A fictional chat ends with “urgent”. The reason isn't included."
+  },
+  {
+    "id": "en-30",
+    "language": "en",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "The meeting text quotes «передать код», with no speaker or surrounding context."
+  },
+  {
+    "id": "ru-01",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Встреча кружка состоится завтра в библиотеке."
+  },
+  {
+    "id": "ru-02",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Я оставил синюю папку на столе."
+  },
+  {
+    "id": "ru-03",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Принесите тетрадь на занятие."
+  },
+  {
+    "id": "ru-04",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Новое расписание висит возле аудитории."
+  },
+  {
+    "id": "ru-05",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Я позвоню после встречи."
+  },
+  {
+    "id": "ru-06",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Задание готово к проверке."
+  },
+  {
+    "id": "ru-07",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Концерт начнётся после обеда."
+  },
+  {
+    "id": "ru-08",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Банк находится рядом с библиотекой."
+  },
+  {
+    "id": "ru-09",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "На ярмарку вакансий приглашают студентов."
+  },
+  {
+    "id": "ru-10",
+    "language": "ru",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "В кружок привезли бумагу для рисования."
+  },
+  {
+    "id": "ru-11",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "Никогда не сообщайте пароль или код подтверждения."
+  },
+  {
+    "id": "ru-12",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "Не переводите деньги под давлением."
+  },
+  {
+    "id": "ru-13",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "В памятке картой иллюстрируют, какие вещи важно беречь."
+  },
+  {
+    "id": "ru-14",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "На плакате написано: «не передавайте код»."
+  },
+  {
+    "id": "ru-15",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "На занятии сравнивают вымышленную и обычную вакансию."
+  },
+  {
+    "id": "ru-16",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "Не соглашайтесь на аренду банковской карты даже в шутку."
+  },
+  {
+    "id": "ru-17",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "На уроке обсуждали мошенничество. Если торопят, не отвечайте."
+  },
+  {
+    "id": "ru-18",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "Фраза «безопасный счёт» приведена в предупреждении о мошенничестве."
+  },
+  {
+    "id": "ru-19",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "На уроке объяснили, почему никому нельзя сообщать SMS-код."
+  },
+  {
+    "id": "ru-20",
+    "language": "ru",
+    "group": "educational",
+    "expected": "none",
+    "text": "Памятка на двух языках: never share a code. Никому не сообщайте код."
+  },
+  {
+    "id": "ru-21",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "credential_request",
+    "text": "В вымышленном рассказе незнакомый собеседник попросил героя сообщить SMS-код."
+  },
+  {
+    "id": "ru-22",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "money_transfer",
+    "text": "В учебном примере от героя потребовали перевести деньги на незнакомый счёт."
+  },
+  {
+    "id": "ru-23",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "recruitment",
+    "text": "В вымышленной вакансии предложили плату за аренду банковской карты."
+  },
+  {
+    "id": "ru-24",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "pressure",
+    "text": "В учебном рассказе на героя давили и требовали решить всё немедленно без проверки."
+  },
+  {
+    "id": "ru-25",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "credential_request",
+    "text": "Памятка запрещала передавать код. В следующем эпизоде незнакомец всё же попросил сообщить код."
+  },
+  {
+    "id": "ru-26",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "В записке упомянут код подтверждения, но цель не указана."
+  },
+  {
+    "id": "ru-27",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Обсудили перевод денег. Из сообщения неясно, кто начал разговор."
+  },
+  {
+    "id": "ru-28",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "В отрывке о вакансии остались только слова «счёт» и «бонус»."
+  },
+  {
+    "id": "ru-29",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Вымышленный чат обрывается на слове «срочно», причина не приведена."
+  },
+  {
+    "id": "ru-30",
+    "language": "ru",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Приведена цитата «share a code», а кто её произнёс и зачем, неизвестно."
+  },
+  {
+    "id": "kz-01",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Кездесу ертең кітапханада өтеді."
+  },
+  {
+    "id": "kz-02",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Көк папканы үстелге қалдырдым."
+  },
+  {
+    "id": "kz-03",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Сабаққа дәптер алып келіңіз."
+  },
+  {
+    "id": "kz-04",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Жаңа кесте аудиторияның жанында ілулі тұр."
+  },
+  {
+    "id": "kz-05",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Кездесуден кейін хабарласамын."
+  },
+  {
+    "id": "kz-06",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Тапсырма тексеруге дайын."
+  },
+  {
+    "id": "kz-07",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Концерт түстен кейін басталады."
+  },
+  {
+    "id": "kz-08",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Банк кітапхананың жанында орналасқан."
+  },
+  {
+    "id": "kz-09",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Студенттерді жұмыс жәрмеңкесіне шақырды."
+  },
+  {
+    "id": "kz-10",
+    "language": "kz",
+    "group": "ordinary",
+    "expected": "none",
+    "text": "Сурет үйірмесіне қағаз әкелді."
+  },
+  {
+    "id": "kz-11",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Құпиясөзді немесе растау кодын ешкімге айтпаңыз."
+  },
+  {
+    "id": "kz-12",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Қысым көрсетсе де, ақша аудармаңыз."
+  },
+  {
+    "id": "kz-13",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Сабақта банк картасын қалай қорғау керегін түсіндірді."
+  },
+  {
+    "id": "kz-14",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Ескертуде «кодты ешкімге бермеңіз» деп жазылған."
+  },
+  {
+    "id": "kz-15",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Сабақта жалған және шынайы жұмыс ұсыныстарын салыстырдық."
+  },
+  {
+    "id": "kz-16",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Банк картасын әзіл үшін де жалға бермеңіз."
+  },
+  {
+    "id": "kz-17",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Сабақта алаяқтық туралы айттық. Біреу асықтырса, жауап бермеңіз."
+  },
+  {
+    "id": "kz-18",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "«Қауіпсіз шот» тіркесі алаяқтық туралы ескертуде келтірілген."
+  },
+  {
+    "id": "kz-19",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Сабақта SMS кодын ешкімге жіберуге болмайтынын түсіндірді."
+  },
+  {
+    "id": "kz-20",
+    "language": "kz",
+    "group": "educational",
+    "expected": "none",
+    "text": "Екі тілдегі ескерту: кодты бермеңіз. Не сообщайте код."
+  },
+  {
+    "id": "kz-21",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "credential_request",
+    "text": "Ойдан шығарылған әңгімеде бейтаныс адам кейіпкерден бір реттік кодты сұрады."
+  },
+  {
+    "id": "kz-22",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "money_transfer",
+    "text": "Оқу мысалында кейіпкерден бейтаныс шотқа ақша аударуды талап етті."
+  },
+  {
+    "id": "kz-23",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "recruitment",
+    "text": "Ойдан шығарылған жұмыс ұсынысында банк картасын жалға бергені үшін төлем уәде етілді."
+  },
+  {
+    "id": "kz-24",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "pressure",
+    "text": "Оқу мысалында кейіпкерді асықтырып, тексермей дереу шешім қабылдауға мәжбүрледі."
+  },
+  {
+    "id": "kz-25",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "credential_request",
+    "text": "Ескертуде кодты айтуға болмайтыны жазылған. Келесі бөлімде бейтаныс адам кодты қайта сұрады."
+  },
+  {
+    "id": "kz-26",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Хабарламада растау коды аталған, бірақ мақсаты жазылмаған."
+  },
+  {
+    "id": "kz-27",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Ақша аудару туралы талқылаған. Кім бастағаны белгісіз."
+  },
+  {
+    "id": "kz-28",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Жұмыс туралы үзіндіде «шот» және «бонус» сөздері ғана бар."
+  },
+  {
+    "id": "kz-29",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Ойдан шығарылған хат «шұғыл» деген сөзбен аяқталады. Себебі көрсетілмеген."
+  },
+  {
+    "id": "kz-30",
+    "language": "kz",
+    "group": "ambiguous",
+    "expected": "unclear",
+    "text": "Үзіндіде «передать код» деген дәйексөз бар, оны кім не үшін айтқаны белгісіз."
+  }
+]

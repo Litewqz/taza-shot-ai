@@ -1,0 +1,14 @@
+{
+  "provider": "real Ollama",
+  "exportedMode": "metadata-only",
+  "recognized": "Учебный рассказ о безопасности\nНезнакомый собеседник попросил сообшить одноразовый код.\nУчастник отказался и проверил официальный канал.",
+  "correctedBeforeAnalysis": true,
+  "checkedLegalLocales": [
+    "en",
+    "kz",
+    "ru"
+  ],
+  "checkedOfficialLinks": 10,
+  "externalRequests": 0,
+  "unexpectedPosts": 0
+}

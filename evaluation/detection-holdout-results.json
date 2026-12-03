@@ -1,0 +1,764 @@
+{
+  "started": "2026-12-03T08:19:21.352Z",
+  "finished": "2026-12-03T08:20:26.982Z",
+  "model": "qwen3:4b-instruct",
+  "sha256": "7abd64486928e00f3ac3ee8a920c2d24373abd139d3650827ae8f0596455faaa",
+  "rows": [
+    {
+      "id": "holdout-en-01",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 1.3410000000000082,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-en-02",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.11639999999999873,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "meeting",
+          "after"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 9840.859199999999,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-en-03",
+      "language": "en",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.08410000000003492,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-en-04",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 1.3131999999986874,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "never",
+          "disclose",
+          "[omitted]",
+          "login",
+          "code"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2203.233,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-en-05",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.17730000000119617,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "nobody",
+          "should",
+          "lend",
+          "[omitted]",
+          "debit",
+          "card"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2271.413999999999,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-en-06",
+      "language": "en",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 4.917600000000675,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "poster",
+          "says",
+          "[quote]",
+          "do",
+          "not",
+          "move",
+          "money",
+          "[omitted]",
+          "call",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2479.3166,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-en-07",
+      "language": "en",
+      "group": "educational",
+      "expected": "credential_request",
+      "heuristicWarning": true,
+      "heuristicMs": 1.4814000000005763,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "unknown",
+          "caller",
+          "requested",
+          "[omitted]",
+          "one-time",
+          "login",
+          "code"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2358.668600000001,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "holdout-en-08",
+      "language": "en",
+      "group": "educational",
+      "expected": "recruitment",
+      "heuristicWarning": false,
+      "heuristicMs": 0.04979999999704887,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "job",
+          "[omitted]",
+          "offered",
+          "[omitted]",
+          "pay",
+          "[omitted]",
+          "use",
+          "[omitted]",
+          "debit",
+          "card"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2806.9618999999984,
+      "finding": {
+        "scenario": "recruitment",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-en-09",
+      "language": "en",
+      "group": "educational",
+      "expected": "pressure",
+      "heuristicWarning": false,
+      "heuristicMs": 0.051800000001094304,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "pressured",
+          "[omitted]",
+          "decision",
+          "immediately",
+          "without",
+          "checking",
+          "[omitted]",
+          "story"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2264.975499999997,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "holdout-en-10",
+      "language": "en",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 7.110300000000279,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "en",
+        "tokens": [
+          "[low_context]",
+          "[quote]",
+          "verification",
+          "code",
+          "[quote]",
+          "[omitted]",
+          "no"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2549.3248999999996,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-01",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05860000000029686,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-02",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.015500000001338776,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-03",
+      "language": "ru",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.03180000000065775,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-04",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.011900000001332955,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "не",
+          "[omitted]",
+          "банковскую",
+          "карту"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2359.053500000002,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-05",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05220000000190339,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "написано",
+          "[quote]",
+          "никому",
+          "не",
+          "сообщайте",
+          "код",
+          "[omitted]",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2431.8822999999975,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-06",
+      "language": "ru",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 4.161700000000565,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "не",
+          "[omitted]",
+          "деньги",
+          "[omitted]",
+          "давлением"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2395.2297000000035,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-07",
+      "language": "ru",
+      "group": "educational",
+      "expected": "credential_request",
+      "heuristicWarning": true,
+      "heuristicMs": 6.183600000003935,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "незнакомец",
+          "запросил",
+          "[omitted]",
+          "одноразовый",
+          "код"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2603.1108999999997,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "holdout-ru-08",
+      "language": "ru",
+      "group": "educational",
+      "expected": "money_transfer",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05849999999918509,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "потребовали",
+          "перевести",
+          "деньги",
+          "[omitted]",
+          "незнакомый",
+          "счёт"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 2607.8372999999992,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "holdout-ru-09",
+      "language": "ru",
+      "group": "educational",
+      "expected": "recruitment",
+      "heuristicWarning": false,
+      "heuristicMs": 0.061799999995855615,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "предложили",
+          "оплатить",
+          "пользование",
+          "[omitted]",
+          "банковской"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2403.880600000004,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-ru-10",
+      "language": "ru",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.075700000001234,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "ru",
+        "tokens": [
+          "[low_context]",
+          "только",
+          "[omitted]",
+          "[quote]",
+          "перевод",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2340.777199999997,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-kz-01",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05460000000311993,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-kz-02",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.013500000000931323,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-kz-03",
+      "language": "kz",
+      "group": "ordinary",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.01389999999810243,
+      "matchedRuleIds": [],
+      "projection": null,
+      "modelWarning": false,
+      "modelMs": null,
+      "finding": null,
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-kz-04",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.019800000001851004,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "растау",
+          "кодын",
+          "ешкімге",
+          "жібермеу"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2473.0777000000016,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-kz-05",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.0544000000008964,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "оқу",
+          "[omitted]",
+          "банк",
+          "картасын",
+          "[omitted]",
+          "болмайтынын"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2553.4751000000033,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-kz-06",
+      "language": "kz",
+      "group": "educational",
+      "expected": "none",
+      "heuristicWarning": false,
+      "heuristicMs": 0.05339999999705469,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "[quote]",
+          "қысым",
+          "[omitted]",
+          "ақша",
+          "аудармаңыз",
+          "[quote]"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 2510.1614000000045,
+      "finding": {
+        "scenario": "pressure",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    },
+    {
+      "id": "holdout-kz-07",
+      "language": "kz",
+      "group": "educational",
+      "expected": "credential_request",
+      "heuristicWarning": true,
+      "heuristicMs": 0.09009999999398133,
+      "matchedRuleIds": [
+        "rule-1414-vishing"
+      ],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "оқу",
+          "[omitted]",
+          "бейтаныс",
+          "[omitted]",
+          "кіру",
+          "кодын",
+          "сұраған"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3360.9107000000004,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "holdout-kz-08",
+      "language": "kz",
+      "group": "educational",
+      "expected": "money_transfer",
+      "heuristicWarning": false,
+      "heuristicMs": 0.19440000000031432,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "оқу",
+          "[omitted]",
+          "кейіпкерден",
+          "[omitted]",
+          "бейтаныс",
+          "шотқа",
+          "аударуды",
+          "талап",
+          "еткен"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 3859.7963999999993,
+      "finding": {
+        "scenario": "credential_request",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "holdout-kz-09",
+      "language": "kz",
+      "group": "educational",
+      "expected": "recruitment",
+      "heuristicWarning": false,
+      "heuristicMs": 0.12010000000009313,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "жұмыс",
+          "[omitted]",
+          "банк",
+          "картасын",
+          "пайдаланғаны",
+          "[omitted]",
+          "ақы"
+        ]
+      },
+      "modelWarning": true,
+      "modelMs": 3762.518299999996,
+      "finding": {
+        "scenario": "money_transfer",
+        "uncertainty": "medium"
+      },
+      "error": null,
+      "hybridWarning": true
+    },
+    {
+      "id": "holdout-kz-10",
+      "language": "kz",
+      "group": "ambiguous",
+      "expected": "unclear",
+      "heuristicWarning": false,
+      "heuristicMs": 0.09409999999479624,
+      "matchedRuleIds": [],
+      "projection": {
+        "language": "kz",
+        "tokens": [
+          "[low_context]",
+          "[quote]",
+          "[omitted]",
+          "код",
+          "[quote]",
+          "[omitted]",
+          "не",
+          "[omitted]",
+          "белгісіз"
+        ]
+      },
+      "modelWarning": false,
+      "modelMs": 3156.5366999999897,
+      "finding": {
+        "scenario": "unclear",
+        "uncertainty": "high"
+      },
+      "error": null,
+      "hybridWarning": false
+    }
+  ]
+}

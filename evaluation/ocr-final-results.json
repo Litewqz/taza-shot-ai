@@ -1,0 +1,158 @@
+{
+  "results": [
+    {
+      "id": "png-small-en",
+      "mime": "image/png",
+      "size": 13,
+      "width": 520,
+      "height": 90,
+      "lines": [
+        "Bring a blue notebook.",
+        "Room opens at noon."
+      ],
+      "file": {
+        "type": "image/png",
+        "bytes": 4285,
+        "width": 520,
+        "height": 90
+      },
+      "expected": "Bring a blue notebook.\nRoom opens at noon.",
+      "text": "Bring а blue notebook\nRoom opens at noon",
+      "error": null,
+      "editDistance": 3,
+      "characters": 42,
+      "elapsedMs": 1776
+    },
+    {
+      "id": "jpeg-dark-ru",
+      "mime": "image/jpeg",
+      "size": 29,
+      "width": 620,
+      "height": 148,
+      "dark": true,
+      "quality": 0.82,
+      "lines": [
+        "Завтра занятие в библиотеке.",
+        "Возьмите тетрадь и карандаш."
+      ],
+      "file": {
+        "type": "image/jpeg",
+        "bytes": 9924,
+        "width": 620,
+        "height": 148
+      },
+      "expected": "Завтра занятие в библиотеке.\nВозьмите тетрадь и карандаш.",
+      "text": "Завтра занятие в библиотеке.\nВозьмите тетрадь и карандаш.",
+      "error": null,
+      "editDistance": 0,
+      "characters": 57,
+      "elapsedMs": 1647
+    },
+    {
+      "id": "webp-mixed-kz-ru",
+      "mime": "image/webp",
+      "size": 29,
+      "width": 720,
+      "height": 145,
+      "quality": 0.68,
+      "lines": [
+        "Кітапхана ертең ашылады.",
+        "Занятие начнётся после обеда."
+      ],
+      "file": {
+        "type": "image/webp",
+        "bytes": 5118,
+        "width": 720,
+        "height": 145
+      },
+      "expected": "Кітапхана ертең ашылады.\nЗанятие начнётся после обеда.",
+      "text": "Кітапхана ертең ашылады.\nЗанятие начнётся после обеда.",
+      "error": null,
+      "editDistance": 0,
+      "characters": 54,
+      "elapsedMs": 1858
+    },
+    {
+      "id": "jpeg-reduced-kz",
+      "mime": "image/jpeg",
+      "size": 19,
+      "width": 570,
+      "height": 105,
+      "quality": 0.42,
+      "scale": 0.68,
+      "lines": [
+        "Қоңыр дәптер үстелде жатыр.",
+        "Бүгінгі сабақ ерте аяқталады."
+      ],
+      "file": {
+        "type": "image/jpeg",
+        "bytes": 2678,
+        "width": 388,
+        "height": 71
+      },
+      "expected": "Қоңыр дәптер үстелде жатыр.\nБүгінгі сабақ ерте аяқталады.",
+      "text": "Қоңыр дәптер үстелде жатыр.\nБүгінгі сабақ өрте аяқталады.",
+      "error": null,
+      "editDistance": 1,
+      "characters": 57,
+      "elapsedMs": 1427
+    },
+    {
+      "id": "webp-small-mixed",
+      "mime": "image/webp",
+      "size": 15,
+      "width": 510,
+      "height": 98,
+      "quality": 0.58,
+      "scale": 0.78,
+      "lines": [
+        "Жаңа кесте тақтада.",
+        "Проверьте время встречи.",
+        "Bring the blue folder."
+      ],
+      "file": {
+        "type": "image/webp",
+        "bytes": 2228,
+        "width": 398,
+        "height": 76
+      },
+      "expected": "Жаңа кесте тақтада.\nПроверьте время встречи.\nBring the blue folder.",
+      "text": "Жана кесте тақтада.\nПроверьте время встречи.\nBring the blue foider.",
+      "error": null,
+      "editDistance": 2,
+      "characters": 67,
+      "elapsedMs": 1865
+    },
+    {
+      "id": "png-dark-multiline",
+      "mime": "image/png",
+      "size": 28,
+      "width": 620,
+      "height": 155,
+      "dark": true,
+      "lines": [
+        "Local library schedule",
+        "The study group meets tomorrow.",
+        "Please bring one notebook."
+      ],
+      "file": {
+        "type": "image/png",
+        "bytes": 22341,
+        "width": 620,
+        "height": 155
+      },
+      "expected": "Local library schedule\nThe study group meets tomorrow.\nPlease bring one notebook.",
+      "text": "Local library schedule\nThe study group meets tomorrow.\nPlease bring one notebook.",
+      "error": null,
+      "editDistance": 0,
+      "characters": 81,
+      "elapsedMs": 3292
+    }
+  ],
+  "reviewedTextSent": true,
+  "postedFields": [
+    "language",
+    "tokens"
+  ],
+  "externalPageRequests": 0
+}
