@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+TAZA_SHOT_AI_BEFORE_STAGE_*.zip
+TAZA_SHOT_AI_STAGE_*.zip
+
+TAZA_SHOT_AI_BEFORE_STAGE_2_3.zip
+
+TAZA_SHOT_AI_BEFORE_STAGE_4.zip
+
+TAZA_SHOT_AI_BEFORE_STAGE_5.zip
